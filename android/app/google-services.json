@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "928763646844",
+    "project_id": "illmia",
+    "storage_bucket": "illmia.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:928763646844:android:85c6e1b7d7e9dbb1d8caf9",
+        "android_client_info": {
+          "package_name": "com.example.illmia"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCOcd06CffmtLx3V9OeGGPd6VO6oRIu2TE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:928763646844:android:be0f9fc440f6d39dd8caf9",
+        "android_client_info": {
+          "package_name": "com.example.taskflow_auth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCOcd06CffmtLx3V9OeGGPd6VO6oRIu2TE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
